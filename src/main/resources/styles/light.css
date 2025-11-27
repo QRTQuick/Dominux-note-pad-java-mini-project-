@@ -1,0 +1,191 @@
+.root {
+    -fx-base: #ffffff;
+    -fx-background: #f0f0f0;
+    background: #f0f0f0;
+    -fx-text-fill: #000000;
+    color: #000000;
+}
+
+/* TextArea editor styling */
+.text-area {
+    -fx-control-inner-background: #ffffff;
+    background-color: #ffffff;
+    -fx-text-fill: #000000;
+    color: #000000;
+    -fx-font-family: 'Consolas', 'Monaco', 'Courier New', monospace;
+    font-family: 'Consolas', 'Monaco', 'Courier New', monospace;
+    -fx-font-size: 13px;
+    font-size: 13px;
+    -fx-padding: 5px;
+    padding: 5px;
+}
+
+.text-area:focused {
+    -fx-focus-color: #0078d4;
+    -fx-faint-focus-color: #0078d422;
+}
+
+/* RichTextFX CodeArea styling */
+.rich-text-area {
+    -fx-control-inner-background: #ffffff;
+    background-color: #ffffff;
+    -fx-text-fill: #000000;
+    color: #000000;
+    -fx-font-family: 'Consolas', 'Monaco', 'Courier New', monospace;
+    font-family: 'Consolas', 'Monaco', 'Courier New', monospace;
+    -fx-font-size: 13px;
+    font-size: 13px;
+}
+
+.rich-text-area:focused {
+    -fx-focus-color: #0078d4;
+    -fx-faint-focus-color: #0078d422;
+}
+
+/* Syntax highlighting classes for light theme */
+.keyword {
+    -fx-text-fill: #0000ff;
+    color: #0000ff;
+    -fx-font-weight: bold;
+    font-weight: bold;
+}
+
+.string {
+    -fx-text-fill: #a31515;
+    color: #a31515;
+}
+
+.comment {
+    -fx-text-fill: #008000;
+    color: #008000;
+    -fx-font-style: italic;
+    font-style: italic;
+}
+
+/* RichTextFX text node selectors (ensure -fx-fill used for Text nodes) */
+.text.keyword { -fx-fill: #0000ff; }
+.text.string { -fx-fill: #a31515; }
+.text.comment { -fx-fill: #008000; -fx-font-style: italic; }
+
+
+/* Line number styling */
+.lineno {
+    -fx-text-fill: #666666;
+    color: #666666;
+    -fx-font-size: 12px;
+    font-size: 12px;
+}
+
+/* Console output styling */
+#consoleArea {
+    -fx-control-inner-background: #f5f5f5;
+    background-color: #f5f5f5;
+    -fx-text-fill: #000000;
+    color: #000000;
+    -fx-font-family: 'Consolas', 'Monaco', 'Courier New', monospace;
+    font-family: 'Consolas', 'Monaco', 'Courier New', monospace;
+    -fx-font-size: 12px;
+    font-size: 12px;
+}
+
+/* Menu and buttons */
+.menu-bar {
+    -fx-background-color: #ffffff;
+    background-color: #ffffff;
+}
+
+.menu-item {
+    -fx-text-fill: #000000;
+    color: #000000;
+}
+
+.button {
+    -fx-background-color: #e8e8e8;
+    background-color: #e8e8e8;
+    -fx-text-fill: #000000;
+    color: #000000;
+    -fx-padding: 8px 16px;
+    padding: 8px 16px;
+    -fx-font-size: 12px;
+    font-size: 12px;
+}
+
+.button:hover {
+    -fx-background-color: #d0d0d0;
+    background-color: #d0d0d0;
+}
+
+.button:pressed {
+    -fx-background-color: #a0a0a0;
+    background-color: #a0a0a0;
+}
+
+/* Tab styling */
+.tab {
+    -fx-background-color: #e8e8e8;
+    background-color: #e8e8e8;
+    -fx-text-fill: #000000;
+    color: #000000;
+}
+
+.tab:selected {
+    -fx-background-color: #ffffff;
+    background-color: #ffffff;
+}
+
+/* List view styling */
+.list-view {
+    -fx-control-inner-background: #ffffff;
+    background-color: #ffffff;
+    -fx-text-fill: #000000;
+    color: #000000;
+}
+
+.list-cell {
+    -fx-text-fill: #000000;
+    color: #000000;
+}
+
+.list-cell:filled:selected {
+    -fx-background-color: #0078d4;
+    background-color: #0078d4;
+    -fx-text-fill: #ffffff;
+    color: #ffffff;
+}
+
+.list-cell:filled:selected:focused {
+    -fx-background-color: #0078d4;
+    background-color: #0078d4;
+}
+
+/* Syntax highlighting token styles */
+.keyword { -fx-fill: #0000ff; fill: #0000ff; -fx-font-weight: bold; font-weight: bold; }
+.comment { -fx-fill: #008000; fill: #008000; }
+.string { -fx-fill: #a31515; fill: #a31515; }
+.number { -fx-fill: #098658; fill: #098658; }
+.operator { -fx-fill: #000000; fill: #000000; }
+
+/* Syntax highlighted text areas */
+.highlighted {
+    -fx-text-fill: #0000ff;
+}
+
+.code-editor_\\.java {
+    -fx-control-inner-background: #f0f8ff;
+}
+
+.code-editor_\\.py {
+    -fx-control-inner-background: #fffacd;
+}
+
+.code-editor_\\.cpp {
+    -fx-control-inner-background: #e0ffff;
+}
+
+.code-editor_\\.js {
+    -fx-control-inner-background: #fff8dc;
+}
+
+.code-editor_\\.css {
+    -fx-control-inner-background: #ffe4e1;
+}

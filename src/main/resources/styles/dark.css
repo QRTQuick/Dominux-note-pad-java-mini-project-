@@ -1,0 +1,196 @@
+.root {
+    -fx-base: #2d2d30;
+    background: #1e1e1e;
+    -fx-background: #1e1e1e;
+    -fx-text-fill: #d4d4d4;
+    color: #d4d4d4;
+}
+
+/* TextArea editor styling */
+.text-area {
+    -fx-control-inner-background: #1e1e1e;
+    background-color: #1e1e1e;
+    -fx-text-fill: #d4d4d4;
+    color: #d4d4d4;
+    -fx-font-family: 'Consolas', 'Monaco', 'Courier New', monospace;
+    font-family: 'Consolas', 'Monaco', 'Courier New', monospace;
+    -fx-font-size: 13px;
+    font-size: 13px;
+    -fx-padding: 5px;
+    padding: 5px;
+}
+
+.text-area:focused {
+    -fx-focus-color: #007acc;
+    -fx-faint-focus-color: #007acc44;
+}
+
+/* RichTextFX CodeArea styling */
+.rich-text-area {
+    -fx-control-inner-background: #1e1e1e;
+    background-color: #1e1e1e;
+    -fx-text-fill: #d4d4d4;
+    color: #d4d4d4;
+    -fx-font-family: 'Consolas', 'Monaco', 'Courier New', monospace;
+    font-family: 'Consolas', 'Monaco', 'Courier New', monospace;
+    -fx-font-size: 13px;
+    font-size: 13px;
+}
+
+.rich-text-area:focused {
+    -fx-focus-color: #007acc;
+    -fx-faint-focus-color: #007acc44;
+}
+
+/* Syntax highlighting classes for dark theme (VS Code colors) */
+.keyword {
+    -fx-text-fill: #569cd6;
+    color: #569cd6;
+    -fx-font-weight: bold;
+    font-weight: bold;
+}
+
+.string {
+    -fx-text-fill: #ce9178;
+    color: #ce9178;
+}
+
+.comment {
+    -fx-text-fill: #6a9955;
+    color: #6a9955;
+    -fx-font-style: italic;
+    font-style: italic;
+}
+
+/* Line number styling */
+.lineno {
+    -fx-text-fill: #858585;
+    color: #858585;
+    -fx-font-size: 12px;
+    font-size: 12px;
+}
+
+/* Console output styling */
+#consoleArea {
+    -fx-control-inner-background: #252526;
+    background-color: #252526;
+    -fx-text-fill: #d4d4d4;
+    color: #d4d4d4;
+    -fx-font-family: 'Consolas', 'Monaco', 'Courier New', monospace;
+    font-family: 'Consolas', 'Monaco', 'Courier New', monospace;
+    -fx-font-size: 12px;
+    font-size: 12px;
+}
+
+/* Menu and buttons */
+.menu-bar {
+    -fx-background-color: #2d2d30;
+    background-color: #2d2d30;
+    -fx-text-fill: #d4d4d4;
+    color: #d4d4d4;
+}
+
+.menu-item {
+    -fx-text-fill: #d4d4d4;
+    color: #d4d4d4;
+}
+
+.menu-item:focused {
+    -fx-background-color: #3e3e42;
+    background-color: #3e3e42;
+}
+
+.button {
+    -fx-background-color: #3e3e42;
+    background-color: #3e3e42;
+    -fx-text-fill: #d4d4d4;
+    color: #d4d4d4;
+    -fx-padding: 8px 16px;
+    padding: 8px 16px;
+    -fx-font-size: 12px;
+    font-size: 12px;
+}
+
+.button:hover {
+    -fx-background-color: #464647;
+    background-color: #464647;
+}
+
+.button:pressed {
+    -fx-background-color: #252526;
+    background-color: #252526;
+}
+
+/* Tab styling */
+.tab {
+    -fx-background-color: #3e3e42;
+    background-color: #3e3e42;
+    -fx-text-fill: #d4d4d4;
+    color: #d4d4d4;
+}
+
+.tab:selected {
+    -fx-background-color: #2d2d30;
+    background-color: #2d2d30;
+    -fx-border-color: #007acc;
+    border-color: #007acc;
+}
+
+/* List view styling */
+.list-view {
+    -fx-control-inner-background: #1e1e1e;
+    background-color: #1e1e1e;
+    -fx-text-fill: #d4d4d4;
+    color: #d4d4d4;
+}
+
+.list-cell {
+    -fx-text-fill: #d4d4d4;
+    color: #d4d4d4;
+}
+
+.list-cell:filled:selected {
+    -fx-background-color: #007acc;
+    background-color: #007acc;
+    -fx-text-fill: #ffffff;
+    color: #ffffff;
+}
+
+.list-cell:filled:selected:focused {
+    -fx-background-color: #007acc;
+    background-color: #007acc;
+}
+
+/* Syntax highlighting token styles */
+.keyword { -fx-fill: #569cd6; fill: #569cd6; -fx-font-weight: bold; font-weight: bold; }
+.comment { -fx-fill: #6a9955; fill: #6a9955; }
+.string { -fx-fill: #ce9178; fill: #ce9178; }
+.number { -fx-fill: #b5cea8; fill: #b5cea8; }
+.operator { -fx-fill: #d4d4d4; fill: #d4d4d4; }
+
+/* Syntax highlighted text areas */
+.highlighted {
+    -fx-text-fill: #569cd6;
+}
+
+/* RichTextFX text node selectors (ensure -fx-fill used for Text nodes) */
+.text.keyword { -fx-fill: #569cd6; fill: #569cd6; -fx-font-weight: bold; }
+.text.string { -fx-fill: #ce9178; fill: #ce9178; }
+.text.comment { -fx-fill: #6a9955; fill: #6a9955; -fx-font-style: italic; font-style: italic; }
+
+
+.code-editor_\\.java {
+    -fx-control-inner-background: #1e1e1e;
+}
+
+.code-editor_\\.py {
+    -fx-control-inner-background: #1e1e1e;
+}
+
+.code-editor_\\.cpp {
+    -fx-control-inner-background: #1e1e1e;
+}
+
+.code-editor_\\.js {
+    -fx-control-inner-background: #1e1e1e;
+}
